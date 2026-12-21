@@ -1,5 +1,8 @@
 Revision history for Alien-Arrow
 
+0.014  2026-12-21
+        - Remove stale onnxruntime include probe paths from alienfile.
+
 0.013  2026-12-11
         - Trim filler wording in documentation.
 
